@@ -23,7 +23,7 @@ import lombok.Setter;
 public class WebShop {
 	
 	public static void main(String[] args) {                       // メインでファィル名を設定している
-		OutputFile.location ="C:\\Users\\くろず\\OneDrive\\Documents\\Useridinfo.txt";
+		OutputFile.location ="";　//学校の環境に置いてるテキストファイルのパスいれてね
 		SpringApplication.run(WebShop.class, args);
 	}
 	
